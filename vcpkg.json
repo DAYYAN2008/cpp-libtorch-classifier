@@ -1,0 +1,9 @@
+{
+  "name": "image-classification",
+  "version-string": "1.0.0",
+  "description": "End-to-end C++ image classification project using LibTorch and OpenCV",
+  "dependencies": [
+    "libtorch",
+    "opencv4"
+  ]
+}

@@ -1,0 +1,26 @@
+# CMake build artifacts
+build/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Vcpkg and local libraries
+vcpkg/
+vcpkg_installed/
+libtorch/
+
+# Logs and outputs
+*.log
+
+# Model weights and datasets
+*.pt
+*.pth
+data/
+datasets/
+
+# IDE specific files
+.vscode/
+.vs/
+*.swp
